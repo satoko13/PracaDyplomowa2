@@ -1,0 +1,32 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# User-specific files
+*.user
+*.userprefs
+*.csproj
+*.sln
+*.booproj
+*.pidb
+*.svd
+*.suo
+
+# IDE / Editor
+.vs/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Addressables
+Assets/AddressableAssetsData/*/*.bin*
+
+# Crashlytics
+crashlytics-build.properties
